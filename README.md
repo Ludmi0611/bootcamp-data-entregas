@@ -23,6 +23,7 @@ En pgAdmin, al registrar el servidor usar host `postgres-db` y puerto `5432`.
 | Semana | Clase | Tarea                                | Archivo                                                  |
 | ------ | ----- | ------------------------------------ | -------------------------------------------------------- |
 | 5      | 9     | Crear tablas y consultar ventas      | [`entregas/semana_5/clase_9.sql`](entregas/semana_5/clase_9.sql) |
+| 6      | 11    | Diseñar una base transaccional (Biblioteca) | [`entregas/semana_6/clase_11.sql`](entregas/semana_6/clase_11.sql) |
 
 ### Cómo correr una entrega
 
