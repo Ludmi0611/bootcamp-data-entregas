@@ -13,8 +13,8 @@ docker compose up -d
 
 | Servicio   | URL / Puerto          | Credenciales (por defecto)             |
 | ---------- | --------------------- | -------------------------------------- |
-| PostgreSQL | `localhost:5433`      | `myuser` / `mypassword`, DB `postgres` |
-| pgAdmin    | http://localhost:8080 | `admin@example.com` / `adminpassword`  |
+| PostgreSQL | `localhost:5433`      |  |
+| pgAdmin    | http://localhost:8080 |  /   |
 
 En pgAdmin, al registrar el servidor usar host `postgres-db` y puerto `5432`.
 
